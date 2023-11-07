@@ -1,1 +1,1 @@
-Welcome to the NodeMaster wiki!
+Pages
